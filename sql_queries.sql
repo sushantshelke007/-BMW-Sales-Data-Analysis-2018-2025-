@@ -76,8 +76,7 @@ SELECT
     year,
     SUM(units_sold) AS yearly_sales
 FROM bmw_sales
-GROUP BY year
-ORDER BY year;
+GROUP BY year;
 
 
 -- 11. Year-wise Total Revenue
